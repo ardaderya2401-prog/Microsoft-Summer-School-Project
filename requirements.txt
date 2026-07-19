@@ -1,0 +1,21 @@
+# requirements.txt
+# Install with:  pip install -r requirements.txt
+
+# ── UI ───────────────────────────────────────────────────────
+streamlit>=1.35.0
+
+# ── Document parsing ─────────────────────────────────────────
+pypdf>=4.0.0          # PDF loading
+python-docx>=1.1.0    # DOCX loading
+
+# ── Numerics ─────────────────────────────────────────────────
+numpy>=1.26.0         # optional – used if you swap in numpy-based similarity
+
+# ── Microsoft Foundry Local SDK ──────────────────────────────
+# Uncomment the line below once Foundry Local is available on your machine.
+# The app runs in placeholder mode without it.
+# foundry-local-sdk>=0.1.0
+
+# ── OpenAI-compatible client (used by Foundry Local) ─────────
+# Also uncomment if using Foundry Local:
+# openai>=1.30.0
